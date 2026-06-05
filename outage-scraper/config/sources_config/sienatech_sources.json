@@ -1,0 +1,79 @@
+[
+    {
+    "id": "ssemc_GA",
+    "utility": "Snapping Shoals EMC",
+    "region": "GA",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/SSEMC/OUTAGE"
+    },
+    {
+    "id": "mvec_TX",
+    "utility": "Magic Valley Electric Coop",
+    "region": "TX",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/MVEC/OUTAGE"
+    },
+    {
+    "id": "dec_DE",
+    "utility": "Delaware Electric Coop",
+    "region": "DE",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/DEC/OUTAGE"
+    },
+    {
+    "id": "unitil_NH_MA",
+    "utility": "Unitil",
+    "region": "NH_MA",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/UNITIL/OUTAGE"
+    },
+    {
+    "id": "bre_NC",
+    "utility": "Blue Ridge Energy",
+    "region": "NC",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/BREMCO/OUTAGE"
+    },
+    {
+    "id": "prec_FL",
+    "utility": "Peace River Electric Coop",
+    "region": "FL",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/PRECO/OUTAGE"
+    },
+    {
+    "id": "homer_AK",
+    "utility": "Homer Electric",
+    "region": "AK",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/HOMER/OUTAGE"
+    },
+    {
+    "id": "cfemc_GA",
+    "utility": "Coweta-Fayette EMC",
+    "region": "GA",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/CFEMC/OUTAGE"
+    },
+    {
+    "id": "cepa_MS",
+    "utility": "Coast EPA",
+    "region": "MS",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/COAST/OUTAGE"
+    },
+    {
+    "id": "bec_NC",
+    "utility": "Brunswick Electric Corporation",
+    "region": "NC",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/BEMC/OUTAGE"
+    },
+    {
+    "id": "joemc_NC",
+    "utility": "Jones-Onslow EMC",
+    "region": "NC",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/JOEMC/OUTAGE"
+    },
+    {
+    "id": "cec_CO",
+    "utility": "CORE Electric Coop",
+    "region": "CO",
+    "data_url": "https://cache.sienatech.com/apex/siena_ords/webmaps/data/CORE/OUTAGE"
+    }
+
+   
+]
+
+
+

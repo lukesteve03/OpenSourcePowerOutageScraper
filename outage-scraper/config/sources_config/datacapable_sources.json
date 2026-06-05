@@ -1,0 +1,59 @@
+[
+    {
+    "id": "entergy_AR",
+    "utility": "Entergy",
+    "region": "AR",
+    "service_url": "https://entergy.datacapable.com/datacapable/v1/entergy/EntergyArkansas/county",
+    "events_esri": {
+        "service_url": "https://arcgis.entergy.datacapable.com/arcgis/rest/services/Public/MapServer",
+        "layer_id": 1,
+        "where": "state = 'AR'",
+        "out_fields": "*",
+        "event_key": null
+    }
+    },
+
+  {
+    "id": "entergy_LA",
+    "utility": "Entergy",
+    "region": "LA",
+    "service_url": "https://entergy.datacapable.com/datacapable/v1/entergy/EntergyLouisiana/county",
+    "events_esri": {
+        "service_url": "https://arcgis.entergy.datacapable.com/arcgis/rest/services/Public/MapServer",
+        "layer_id": 1,
+        "where": "state = 'LA'",
+        "out_fields": "*",
+        "event_key": null
+    }
+  },
+
+  {
+    "id": "entergy_MS",
+    "utility": "Entergy",
+    "region": "MS",
+    "service_url": "https://entergy.datacapable.com/datacapable/v1/entergy/EntergyMississippi/county",
+    "events_esri": {
+        "service_url": "https://arcgis.entergy.datacapable.com/arcgis/rest/services/Public/MapServer",
+        "layer_id": 1,
+        "where": "state = 'MS'",
+        "out_fields": "*",
+        "event_key": null
+    }
+  },
+  {
+    "id": "entergy_TX",
+    "utility": "Entergy",
+    "region": "TX",
+    "service_url": "https://entergy.datacapable.com/datacapable/v1/entergy/EntergyTexas/county",
+    "events_esri": {
+        "service_url": "https://arcgis.entergy.datacapable.com/arcgis/rest/services/Public/MapServer",
+        "layer_id": 1,
+        "where": "state = 'TX'",
+        "out_fields": "*",
+        "event_key": null
+    }
+  }
+
+]
+
+    

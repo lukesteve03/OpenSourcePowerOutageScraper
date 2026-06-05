@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment / secrets
+.env
+.env.local
+.env.production
+
+# Data output (local dev runs)
+test_data/
+data/
+
+# Caches
+.cache_plss/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+*.log
+
+
+eaglei_historical_data/

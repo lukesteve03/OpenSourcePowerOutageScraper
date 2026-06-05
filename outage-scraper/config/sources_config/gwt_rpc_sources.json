@@ -1,0 +1,221 @@
+[
+    {
+        "id": "jemc_GA",
+        "utility": "Jackson EMC",
+        "region": "GA",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://webapps.jacksonemc.com/nisc/maps/MemberOutageMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://webapps.jacksonemc.com/nisc/maps/MemberOutageMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://webapps.jacksonemc.com/nisc/maps/MemberOutageMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County",
+        "cookie_header": "cf_clearance=ApZy3fkqumQJLl7GRpoeux5TOuc1jzZ4mx7ASvUaKqE-1769640606-1.2.1.1-aStcC1UYqT.FgBOyzF08b_FchuIpNiTxd7R2oKKFJxENT3fj4nUzDactrHmXIeLc6Hq63dkUVuRTYbf8vJHqd9LEVO5Q8UXmEj61p7mP4xijErzN2WPeq6pmFzyh7zil9vuaK1PiJnkDPhBOui1UgoF9GSjlDXay8m7G5TDKTi0MkrTJGr3gh_Fl17waM9cBemrxbFk9Ip_QRv5F5oKSL_LsvA7lJCdogq4DiIVo1Mo"
+    },
+    {
+        "id": "smepa_MS",
+        "utility": "Southwest Mississippi EPA",
+        "region": "MS",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.swepa.coop/woViewer/MapWiseWeb/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.swepa.coop/woViewer/MapWiseWeb/",
+        "x_gwt_permutation": "70D741A24A3E3070FF4D3E5240EA8942",
+        "rpc_payload": "7|0|4|https://ebill.swepa.coop/woViewer/MapWiseWeb/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County",
+        "extra_headers": {
+            "coop.nisc.outagewebmap.configname": "Outage Web Map",
+            "Referer": "https://ebill.swepa.coop/woViewer/mapviewer.html?config=Outage+Web+Map"
+        }
+    },
+    {
+        "id": "cec_MI",
+        "utility": "Cherryland Electric Coop",
+        "region": "MI",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://secure.cecelec.com/maps/external/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://secure.cecelec.com/maps/external/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://secure.cecelec.com/maps/external/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Zip Code",
+        "active_region_label_aliases": ["zipCode", "Zipcode", "ZIP Code"],
+        "drop_region_names": ["Zip Code", "zipCode"]
+    },
+    {
+        "id": "gcec_TX",
+        "utility": "Grayson-Collin Electric Coop",
+        "region": "TX",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.grayson-collin.coop/maps/ext/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.grayson-collin.coop/maps/ext/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://ebill.grayson-collin.coop/maps/ext/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Outages By Zip Code For Gcec Web Map"
+    },
+    {
+        "id": "eu_TN",
+        "utility": "Energy United",
+        "region": "TN",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://smarthub.energyunited.com/maps/OutageMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://smarthub.energyunited.com/maps/OutageMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://smarthub.energyunited.com/maps/OutageMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Counties"
+
+    },
+    {
+        "id": "hrea_WV",
+        "utility": "Harrison REA",
+        "region": "WV",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://harrisonrea.ebill.coop/maps/external/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://harrisonrea.ebill.coop/maps/external/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://harrisonrea.ebill.coop/maps/external/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County"
+    },
+    {
+        "id": "clec_MI",
+        "utility": "Cloverland Electric Coop",
+        "region": "MI",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.cloverland.com/maps/public/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.cloverland.com/maps/public/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://ebill.cloverland.com/maps/public/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County"
+    },
+    {
+        "id": "tpud_OR",
+        "utility": "Tillamook PUD",
+        "region": "OR",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.tpud.org/maps/external/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.tpud.org/maps/external/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://ebill.tpud.org/maps/external/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County"
+    },
+    {
+        "id": "gle_MI",
+        "utility": "Great Lakes Energy",
+        "region": "gle_MI",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://bcsh.glenergy.com/maps/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://bcsh.glenergy.com/maps/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://bcsh.glenergy.com/maps/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County"
+    },
+    {
+        "id": "rcec_TX",
+        "utility": "Rusk County Electric Coop",
+        "region": "TX",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.rcelectric.org/woViewer/MapWiseWeb/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.rcelectric.org/woViewer/MapWiseWeb/",
+        "x_gwt_permutation": "70D741A24A3E3070FF4D3E5240EA8942",
+        "rpc_payload": "7|0|4|https://ebill.rcelectric.org/woViewer/MapWiseWeb/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Zip Codes",
+        "extra_headers": {
+            "coop.nisc.outagewebmap.configname": "Outage Web Map",
+            "Referer": "https://ebill.rcelectric.org/woViewer/mapviewer.html?config=Outage+Web+Map"
+        }
+    },
+    {
+        "id": "hemc_GA",
+        "utility": "Habersham EMC",
+        "region": "GA",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://niscconnect.hemc.coop/maps/OutageMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://niscconnect.hemc.coop/maps/OutageMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://niscconnect.hemc.coop/maps/OutageMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Counties Served"
+    },
+    {
+        "id": "skrecc_KY",
+        "utility": "South Kentucky RECC",
+        "region": "KY",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://nisc.skrecc.com/maps/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://nisc.skrecc.com/maps/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://nisc.skrecc.com/maps/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Counties"
+    },
+    {
+        "id": "nppd_NE",
+        "utility": "Norris PPD",
+        "region": "NE",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.norrisppd.com/maps/ext/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.norrisppd.com/maps/ext/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://ebill.norrisppd.com/maps/ext/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Zip Code"
+    },
+    {
+        "id": "kea_AK",
+        "utility": "Kodiak Electric Association",
+        "region": "AK",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.kodiakelectric.com/maps/OMS/maps/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.kodiakelectric.com/maps/OMS/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://ebill.kodiakelectric.com/maps/OMS/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Regions"
+    },
+    {
+        "id": "nec_ND",
+        "utility": "Nodak Electric Coop",
+        "region": "ND",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.nodakelectric.com/woViewer/MapWiseWeb/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.nodakelectric.com/woViewer/MapWiseWeb/",
+        "x_gwt_permutation": "70D741A24A3E3070FF4D3E5240EA8942",
+        "rpc_payload": "7|0|4|https://ebill.nodakelectric.com/woViewer/MapWiseWeb/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County",
+        "extra_headers": {
+            "coop.nisc.outagewebmap.configname": "Outage Web Map",
+            "Referer": "https://ebill.nodakelectric.com/woViewer/mapviewer.html?config=Outage+Web+Map"
+        }
+    },
+    {
+        "id": "mwec_MT_ND",
+        "utility": "Mountrail-Williams Electric Coop",
+        "region": "MT_ND",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://hub.mwec.com/maps/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://hub.mwec.com/maps/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://hub.mwec.com/maps/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Counties"
+    },
+    {
+        "id": "rrec_ND",
+        "utility": "Roughrider Electric Coop",
+        "region": "ND",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://roughriderelectric.ebill.coop/maps/external/OutageWebMap/maps/GWT.rpc",
+        "x_gwt_module_base": "https://roughriderelectric.ebill.coop/maps/external/OutageWebMap/maps/",
+        "x_gwt_permutation": "1D9BF682AF8D25FA7709856C83E9910F",
+        "rpc_payload": "7|0|4|https://roughriderelectric.ebill.coop/maps/external/OutageWebMap/maps/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "Counties"
+    },
+    {
+        "id": "wre_SD",
+        "utility": "West River Electric",
+        "region": "SD",
+        "backend": "omswebmap_gwt_rpc",
+        "rpc_url": "https://ebill.westriver.com/mapviewer/MapWiseWeb/GWT.rpc",
+        "x_gwt_module_base": "https://ebill.westriver.com/mapviewer/MapWiseWeb/",
+        "x_gwt_permutation": "70D741A24A3E3070FF4D3E5240EA8942",
+        "rpc_payload": "7|0|4|https://ebill.westriver.com/mapviewer/MapWiseWeb/|612278413EC26C34D54A3907AA0CDFD8|coop.nisc.oms.webmap.services.RpcCombinedOutageDetailsService|getCombinedOutageDetails|1|2|3|4|0|",
+        "active_region_label": "County",
+        "extra_headers": {
+            "coop.nisc.outagewebmap.configname": "Outage Web Map",
+            "Referer": "https://ebill.westriver.com/mapviewer/mapviewer.html?config=Outage+Web+Map"
+        }
+    }
+    
+]

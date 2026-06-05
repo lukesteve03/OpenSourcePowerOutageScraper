@@ -1,0 +1,23 @@
+[
+    {
+        "id": "tepa_MS_TN",
+        "utility": "Tippah EPA",
+        "region": "MS_TN",
+        "data_url": "https://webmap.tippahepa.com/OMSWebMap/MobileMap/OMSMobileService.asmx",
+        "verify_ssl": false
+    },
+    {
+        "id":"frrec_ID_MT_WY",
+        "utility":"Fall River REC",
+        "region":"ID_MT_WY",
+        "data_url":"https://outage.fallriverelectric.com/omswebmap/MobileMap/OMSMobileService.asmx"
+    },
+    {
+        "id":"yec_SC",
+        "utility":"York Electric Coop",
+        "region":"SC",
+        "data_url":"https://outage.yorkelectric.net/omswebmap/MobileMap/OMSMobileService.asmx",
+        "verify_ssl": false
+    }
+
+]    

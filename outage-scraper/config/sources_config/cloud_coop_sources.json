@@ -1,0 +1,179 @@
+[
+    {
+        "id":"svec_TN",
+        "utility":"Sequachee Valley Electric Coop",
+        "region":"TN",
+        "json": "https://outagemap-data.cloud.coop/svalleyec/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "cwp_WA_OR_ID",
+        "utility": "Clearwater Power",
+        "region": "WA_OR_ID",
+        "json":"https://outagemap-data.cloud.coop/clearwaterpower/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id":"poudre_CO",
+        "utility":"Poudre Valley REA",
+        "region":"CO",
+        "json":"https://outagemap-data.cloud.coop/pvrea/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id":"piegc_MI",
+        "utility":"Presque Isle Electric and Gas Coop",
+        "region":"MI",
+        "json":"https://outagemap-data.cloud.coop/pieg/Hosted_Outage_Map/summary.json"
+    },
+
+    {
+        "id": "missoula_MT_ID",
+        "utility": "Missoula Electric Coop",
+        "region": "MT_ID",
+        "json":"https://outagemap-data.cloud.coop/meccoop/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "clpud_OR",
+        "utility": "Central Lincoln PUD",
+        "region": "OR",
+        "json":"https://outagemap-data.cloud.coop/clpud/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "hwe_WY_CO_NE",
+        "utility": "High West Energy",
+        "region": "WY_CO_NE",
+        "json":"https://outagemap-data.cloud.coop/highwestenergy/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "vec_VT",
+        "utility": "Vermont Electric Coop",
+        "region": "VT",
+        "json":"https://outagemap-data.cloud.coop/vermontelectric/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "ysec_MT",
+        "utility": "Yellowstone Electric Coop",
+        "region": "MT",
+        "json":"https://outagemap-data.cloud.coop/yvec/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "mtemc_TN",
+        "utility": "Middle Tennessee Electric Membership Corp",
+        "region": "TN",
+        "json":"https://outagemap-data.cloud.coop/mtemc/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "cse_TX",
+        "utility": "CoServ Electric",
+        "region": "TX",
+        "json":"https://outagemap-data.cloud.coop/coserv/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "wrec_FL",
+        "utility": "Withlacoochee River Electric Coop",
+        "region": "FL",
+        "json":"https://outagemap-data.cloud.coop/withlacoochee/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "lcec_FL",
+        "utility": "Lee County Electric Coop",
+        "region": "FL",
+        "json":"https://outagemap-data.cloud.coop/lcecswfl/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "semc_GA",
+        "utility": "Sawnee EMC",
+        "region": "GA",
+        "json":"https://outagemap-data.cloud.coop/sawnee/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "hu_AL",
+        "utility": "Huntsville Utilities",
+        "region": "AL",
+        "json":"https://outagemap-data.cloud.coop/hsvutil/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "cec_FL",
+        "utility": "Clay Electric Coop",
+        "region": "FL",
+        "json":"https://outagemap-data.cloud.coop/clayelectric/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "oec_OK_AR",
+        "utility": "Ozarks Electric Coop",
+        "region": "OK_AR",
+        "json":"https://outagemap-data.cloud.coop/ozarksecc/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "vec_TN",
+        "utility": "Volunteer Energy Coop",
+        "region": "TN",
+        "json":"https://outagemap-data.cloud.coop/volunteer/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "swlemc_LA",
+        "utility": "Southwest Louisiana EMC",
+        "region": "LA",
+        "json":"https://outagemap-data.cloud.coop/slemco/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "shec_TX",
+        "utility": "Sam Houston Electric Coop",
+        "region": "TX",
+        "json":"https://outagemap-data.cloud.coop/samhouston/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "sve_SD_MN_IA",
+        "utility": "Sioux Valley Energy",
+        "region": "SD_MN_IA",
+        "json":"https://outagemap-data.cloud.coop/siouxvalleyenergy/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "saec_TX_OK_AR",
+        "utility": "Southwest Arkansas Electric Coop",
+        "region": "TX_OK_AR",
+        "json":"https://outagemap-data.cloud.coop/swrea/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "nhec_NH",
+        "utility": "New Hampshire Electric Coop",
+        "region": "NH",
+        "json":"https://outagemap-data.cloud.coop/nhec/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "br_TN",
+        "utility": "Bright Ridge",
+        "region": "TN",
+        "json":"https://outagemap-data.cloud.coop/brightridge/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "me_AK",
+        "utility": "Matanuska Electric",
+        "region": "AK",
+        "json":"https://outagemap-data.cloud.coop/mea/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "cec_LA",
+        "utility": "Claiborne Electric Coop",
+        "region": "LA",
+        "json":"https://outagemap-data.cloud.coop/our/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "lre_OH",
+        "utility": "Licking Rural Electrification",
+        "region": "OH",
+        "json":"https://outagemap-data.cloud.coop/theenergycoop/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "bre_OH",
+        "utility": "Buckeye Rural Electric",
+        "region": "OH",
+        "json":"https://outagemap-data.cloud.coop/buckeyerec/Hosted_Outage_Map/summary.json"
+    },
+    {
+        "id": "dppd_NE",
+        "utility": "Dawson PPD",
+        "region": "NE",
+        "json":"https://outagemap-data.cloud.coop/dawsonpower/Hosted_Outage_Map/summary.json"
+    }
+
+
+]

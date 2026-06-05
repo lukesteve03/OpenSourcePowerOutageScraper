@@ -1,0 +1,411 @@
+[
+  {
+    "id": "xcel_MN",
+    "utility": "Xcel Energy",
+    "region": "MN",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'MN'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_WI",
+    "utility": "Xcel Energy",
+    "region": "WI",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'WI'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_CO",
+    "utility": "Xcel Energy",
+    "region": "CO",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'CO'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_ND",
+    "utility": "Xcel Energy",
+    "region": "ND",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'ND'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_SD",
+    "utility": "Xcel Energy",
+    "region": "SD",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'SD'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_TX",
+    "utility": "Xcel Energy",
+    "region": "TX",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'TX'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_NM",
+    "utility": "Xcel Energy",
+    "region": "NM",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'NM'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_OK",
+    "utility": "Xcel Energy",
+    "region": "OK",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'OK'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "xcel_KS",
+    "utility": "Xcel Energy",
+    "region": "KS",
+    "service_url": "https://emcs-gis.esriemcs.com/arcgis/rest/services/Xcel/XcelOutage/MapServer",
+    "layer_id": 3,
+    "where": "states = 'KS'",
+    "field_map": {
+      "customers_out": "customers",
+      "state": "states",
+      "county": "county",
+      "event_key": "globalid",
+      "start_time": "off_",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "central_maine_power_ME",
+    "utility": "Central Maine Power",
+    "region": "ME",
+    "service_url": "https://avangrid-maine-ags.esriemcs.com/arcgis/rest/services/CMPOutageMap_v2/MapServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "field_map": {
+      "customers_out": "NumOut",
+      "area_name": "BgName",
+      "etr": "EtrMax"
+    }
+  },
+  {
+    "id": "ce_MI",
+    "utility": "Consumers Energy",
+    "region": "MI",
+    "service_url": "https://www.consumersenergy.com/arcgispublic/rest/services/CEOutageMap/MapServer",
+    "layer_id": 1,
+   "field_map": {
+      "customers_out": "CUSTOMER_COUNT",
+      "state": null,
+      "county": null,
+      "area_name": null,
+      "event_key": "JOB_ID",
+      "start_time": "OUTAGE_TIME",
+      "etr": "EST_TIME_ETR"
+    }
+  },
+  {
+    "id": "chelan_WA",
+    "utility": "Chelan County PUD",
+    "region": "WA",
+    "service_url": "https://services1.arcgis.com/3ymEnGydxeYILJzI/arcgis/rest/services/Outages_view/FeatureServer",
+    "layer_id": 0,
+    "field_map": {
+      "customers_out": "AffectedCustomers",
+      "start_time": "StartTime",
+      "etr": "EstimatedEndTime",
+      "area_name": "CommunityName",
+      "event_key": "OutageID"
+    }
+  },
+  {
+    "id": "aps_AZ",
+    "utility": "Arizona Public Service Company",
+    "region": "AZ",
+    "service_url": "https://aps-ags.esriemcs.com/arcgis/rest/services/APSOutageMap/MapServer",
+    "layer_id": 0,
+    "field_map": {
+      "customers_out": "customers",
+      "start_time": "off",
+      "etr": "etr",
+      "area_name": "city",
+      "county": "city",
+      "event_key": "OBJECTID"
+    }
+  },
+  {
+    "id": "rge_NY",
+    "utility": "Rochester Gas and Electric Corp",
+    "region": "NY",
+    "service_url": "https://avangrid-newyork-ags.esriemcs.com/arcgis/rest/services/RGEOutageMap_v2/MapServer",
+    "layer_id": 0,
+    "field_map": {
+      "customers_out": "NumOut",
+      "customers_served": "NumServed",
+      "percent_customers_out": "PercentOut",
+      "etr": "EtrMax",
+      "area_name": "BgName",
+      "event_key": "OBJECTID"
+    }
+  },
+  {
+    "id": "pge_CA",
+    "utility": "Pacific Gas and Electric Company",
+    "region": "CA",
+    "service_url": "https://ags.pge.esriemcs.com/arcgis/rest/services/43/outages/MapServer",
+    "layer_id": 4,
+    "field_map": {
+      "customers_out": "EST_CUSTOMERS",
+      "start_time": "OUTAGE_START",
+      "county": "COUNTY",
+      "etr": "CURRENT_ETOR",
+      "event_key": "OBJECTID"
+    }
+  },
+
+  {
+    "id": "ladwp_CA",
+    "utility": "Los Angeles Dept of Water & Power",
+    "region": "CA",
+    "service_url": "https://services2.arcgis.com/v0bIBBLIiGigCimX/ArcGIS/rest/services/PowerOutages_Data/FeatureServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "out_fields": "CITY_NAM,FAC_JOB_STATUS_NAM,ETR_DATETIME,ETR_DATETIME_CHAR,COUNT_IN_RANK,COUNT_OTHERS,OBJECTID",
+    "field_map": {
+      "area_name": "CITY_NAM",
+      "customers_out": "COUNT_IN_RANK",
+      "etr": "ETR_DATETIME",
+      "event_key": "OBJECTID"
+    }
+  },
+
+  {
+    "id": "np_MN_WI",
+    "utility": "Minnesota Power",
+    "region": "MN_WI",
+    "service_url": "https://services.arcgis.com/ehV0YC56b0w2eenG/ArcGIS/rest/services/OutageMap2021AGOL_viewLayer/FeatureServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "field_map": {
+      "area_name": "LOCATION",
+      "customers_out": "CUSTCOUNT",
+      "etr": "ETR",
+      "event_key": "OBJECTID"
+    }
+  },
+
+  {
+    "id": "cemc_TN",
+    "utility": "Cumberland EMC",
+    "region": "TN",
+    "service_url": "https://services.arcgis.com/Lr6UoJ6qLtKTzGkY/ArcGIS/rest/services/OutageMap2017/FeatureServer",
+    "layer_id": 4,
+    "where": "1=1",
+    "field_map": {
+      "area_name": "COUNTY",
+      "customers_out": "CustomersAffected",
+      "customers_served":"CustomersServed",
+      "event_key": "OBJECTID"
+    }
+  },
+
+
+  {
+    "id": "nyseg_NY",
+    "utility": "New York State Electric & Gas",
+    "region": "NY",
+    "service_url": "https://avangrid-newyork-ags.esriemcs.com/arcgis/rest/services/NYSEGOutageMap_v2/MapServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "field_map": {
+      "area_name": "BgName",
+      "customers_out": "NumOut",
+      "customers_served":"NumServed",
+      "event_key": "OBJECTID"
+    }
+  },
+  {
+    "id": "oppd_NE",
+    "utility": "Omaha PPD",
+    "region": "NE",
+    "service_url": "https://services2.arcgis.com/knPkBS6PAixcYX73/ArcGIS/rest/services/ResponderOutages57_view/FeatureServer",
+    "layer_id": 1,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "CUSTOMER_COUNT",
+      "state": "REGION",
+      "county": "LES_AREA",
+      "area_name": "REGION",
+      "event_key": "OBJECTID",
+      "start_time": "TIME_OUTAGE",
+      "etr": null
+    }
+  },
+  {
+    "id": "les_NE",
+    "utility": "Lincoln Electric System",
+    "region": "NE",
+    "service_url": "https://services2.arcgis.com/knPkBS6PAixcYX73/ArcGIS/rest/services/ResponderOutages57_view/FeatureServer",
+    "layer_id": 1,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "CUSTOMER_COUNT",
+      "state": "REGION",
+      "county": "LES_AREA",
+      "area_name": "REGION",
+      "event_key": "OBJECTID",
+      "start_time": "TIME_OUTAGE",
+      "etr": null
+    }
+  },
+  {
+    "id": "ssvec_AZ",
+    "utility": "Sulphur Springs Valley Electric Coop",
+    "region": "AZ",
+    "service_url": "https://services.arcgis.com/oiVF7alPNKGlpRRF/arcgis/rest/services/Active_Outages_Public/FeatureServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "CUSTOMER_COUNT",
+      "state": "REGION",
+      "area_name": "REGION",
+      "event_key": "OBJECTID",
+      "start_time": "TIME_OUTAGE",
+      "etr": null
+    }
+  },
+  {
+    "id": "cot_FL",
+    "utility": "City of Tallahassee",
+    "region": "FL",
+    "service_url": "https://tallahassee-ags.esriemcs.com/arcgis/rest/services/TallahasseeOutageMap/MapServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "customers",
+      "area_name": "region",
+      "event_key": "OBJECTID",
+      "etr": "etr"
+    }
+  },
+  {
+    "id": "eweb_OR",
+    "utility": "Eugene Water & Electric Board",
+    "region": "OR",
+    "service_url": "https://services7.arcgis.com/6AM8yPAeyXiPc9eF/ArcGIS/rest/services/PublicOutageMap_Public_View/FeatureServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "custcnt",
+      "area_name": "Shape__Area",
+      "event_key": "OBJECTID",
+      "etr": "etor"
+    }
+  },
+  {
+    "id": "ce_MN",
+    "utility": "Connexus Energy",
+    "region": "MN",
+    "service_url": "https://services6.arcgis.com/tLxmfwKZGo8Ff5TR/ArcGIS/rest/services/OutagePro_WFL1/FeatureServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "CUSTOMER_C",
+      "event_key": "INCIDENT_I",
+      "start_time": "TIME_OUTAG",
+      "etr": null
+    }
+  },
+  {
+    "id": "tpu_WA",
+    "utility": "Tacoma Public Utilities",
+    "region": "WA",
+    "service_url": "https://services8.arcgis.com/WmwtIvhWFFy9A5go/ArcGIS/rest/services/Outage_Area_view/FeatureServer",
+    "layer_id": 0,
+    "where": "1=1",
+    "return_geometry": true,
+    "field_map": {
+      "customers_out": "CustAffected",
+      "area_name": "Shape__Area",
+      "event_key": "OBJECTID",
+      "etr": "ETR"
+    }
+  }
+
+]
+
+

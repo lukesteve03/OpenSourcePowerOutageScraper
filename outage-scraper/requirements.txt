@@ -1,0 +1,13 @@
+dotenv
+requests
+plotly
+numpy
+pandas
+truststore
+psycopg[binary]==3.2.1
+urllib3
+certifi
+geopandas 
+shapely 
+requests 
+pyogrio

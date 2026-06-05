@@ -1,0 +1,51 @@
+services:
+  scraper:
+    build:
+      context: ./outage-scraper
+      dockerfile: Dockerfile
+    volumes:
+      - ${OUTPUT_DATA_PATH}:/data
+    command: ["python", "main.py"]
+    env_file: .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  outage-api:
+    build:
+      context: ./outage-api
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:5000:5000"
+    env_file: .env
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16
+    env_file: .env
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${PGUSER} -d ${PGDATABASE}"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./outage-scraper/config/postgres/init:/docker-entrypoint-initdb.d:ro
+    ports:
+      - "5432:5432"
+
+  grafana:
+    image: grafana/grafana:latest
+    env_file: .env
+    ports:
+      - "3000:3000"
+    volumes:
+      - grafana:/var/lib/grafana
+    depends_on:
+      - postgres
+
+volumes:
+  pgdata:
+  grafana:

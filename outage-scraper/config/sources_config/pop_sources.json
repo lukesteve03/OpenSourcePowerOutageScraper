@@ -1,0 +1,29 @@
+[
+    {
+    "id": "bhe_MT_WY_SD_CO",
+    "utility": "Black Hills Energy",
+    "region": "MT_WY_SD_CO",
+    "base_url": "https://www.blackhillsenergy.com"
+    },
+    {
+    "id": "tid_CA",
+    "utility": "Turlock Irrigation District",
+    "region": "CA",
+    "base_url": "https://outages.tid.org"
+    },
+    {
+    "id": "lcub_TN",
+    "utility": "Lenoir City Utilities Board",
+    "region": "TN",
+    "base_url": "https://portal.lcub.com:8052",
+    "verify_ssl": false
+    },
+    {
+    "id": "reu_CA",
+    "utility": "Redding Electric Utility",
+    "region": "CA",
+    "base_url": "https://reuoutage.ci.redding.ca.us"
+    }
+]
+
+

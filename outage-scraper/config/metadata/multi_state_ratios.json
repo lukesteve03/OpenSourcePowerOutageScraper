@@ -1,0 +1,341 @@
+[
+    {
+      "client_id": "appapower_VA_WV_TN",
+      "utility": "Appalachian Power Company",
+      "region": "VA_WV_TN",
+      "ratio": {
+            "VA": 0.5211,
+            "WV": 0.4320,
+            "TN": 0.0468
+                }
+      
+    },
+    {
+      "client_id": "avista_NW",
+      "region": "WA_ID_MT",
+      "utility": "Avista Corporation",
+      "ratio": {
+            "WA": 0.6468,
+            "ID": 0.3532,
+            "MT": 0.000007
+      }
+    },
+    {
+      "client_id": "brmemc_GA_NC",
+      "region": "GA_NC",
+      "utility": "Blue Ridge Mountain EMC",
+      "ratio": {
+            "GA": 0.6750,
+            "NC": 0.3249
+      }
+    },
+    {
+      "client_id": "cwp_WA_OR_ID",
+      "utility": "Clearwater Power",
+      "region": "WA_OR_ID",
+      "ratio": {
+          "WA" :0.028896,
+          "OR": 0.004847,
+          "ID": 0.96625
+      }
+    },
+    {
+      "client_id": "delmarva_MD_DE",
+      "utility": "Delmarva Power",
+      "region": "MD_DE",
+      "ratio": {
+          "MD": 0.38812,
+          "DE": 0.61187
+      }
+    },
+    {
+      "client_id": "dominion_NC_VA",
+      "utility": "Dominion Energy",
+      "region": "NC_VA",
+      "ratio": {
+          "NC": 0.0455390021326561,
+          "VA": 0.954460
+      }
+    },
+    {
+      "client_id": "duke_DEC",
+      "utility": "Duke Energy",
+      "region": "NC_SC",
+      "ratio": {
+          "NC": 0.81241,
+          "SC": 0.18758
+      }
+    },
+    {
+      "client_id": "duke_DEM",
+      "utility": "Duke Energy",
+      "region": "OH_KY",
+      "ratio": {
+          "OH": 0.83050,
+          "KY": 0.16949
+      }
+    },
+    {
+      "client_id": "evergy_KS_MO",
+      "utility": "Evergy",
+      "region": "KS_MO",
+      "ratio": {
+          "KS": 0.609148,
+          "MO": 0.390851
+      }
+    },
+    {
+      "client_id": "hwe_WY_CO_NE",
+      "utility": "High West Energy",
+      "region": "WY_CO_NE",
+      "ratio": {
+          "WY": 0.6514,
+          "CO": 0.09177,
+          "NE": 0.25688
+      }
+    },
+    {
+      "client_id": "imp_IN_MI",
+      "utility": "Indiana Michigan Power",
+      "region": "IN_MI",
+      "ratio": {
+          "IN": 0.784887,
+          "MI": 0.215112
+      }
+    },
+    {
+      "client_id": "missoula_MT_ID",
+      "utility": "Missoula Electric Coop",
+      "region": "MT_ID",
+      "ratio": {
+          "MT": 0.9978935,
+          "ID": 0.002106
+      }
+    },
+    {
+      "client_id": "nli_WA_ID_MT",
+      "utility": "Northern Lights Inc.",
+      "region": "WA_ID_MT",
+      "ratio": {
+          "WA": 0.00006,
+          "ID": 0.8654843,
+          "MT": 0.1338161468191918
+      }
+    },
+    {
+      "client_id": "np_MN_WI",
+      "utility": "Minnesota Power",
+      "region": "MN_WI",
+      "ratio": {
+          "WI": 0.0209618164422484,
+          "MN": 0.9790381835577516
+      }
+    },
+    {
+      "client_id": "oec_OK_AR",
+      "utility": "Ozarks Electric Coop",
+      "region": "OK_AR",
+      "ratio": {
+          "OK": 0.0686468612108639,
+          "AR": 0.93135313
+      }
+    },
+    {
+      "client_id": "oge_OK_AR",
+      "utility": "OG&E Energy Corporation",
+      "region": "OK_AR",
+      "ratio": {
+          "OK": 0.9166755325328373,
+          "AR": 0.0833244674671627
+      }
+    },
+    {
+      "client_id": "otp_ND_SD_MN",
+      "utility": "Otter Tail Power Company",
+      "region": "ND_SD_MN",
+      "ratio": {
+          "ND": 0.435659406,
+          "SD": 0.086618,
+          "MN": 0.47772259359
+      }
+    },
+    {
+      "client_id": "pepco_MD_DC",
+      "utility": "Pepco",
+      "region": "MD_DC",
+      "ratio": {
+          "MD": 0.641486691,
+          "DC": 0.3585133086175494
+      }
+    },
+    {
+      "client_id": "saec_TX_OK_AR",
+      "utility": "Southwest Arkansas Electric Coop",
+      "region": "TX_OK_AR",
+      "ratio": {
+          "TX": 0.0133098321,
+          "OK": 0.0027907712471471,
+          "AR": 0.98389939
+      }
+    },
+    {
+      "client_id": "sepc_LA_AR_TX",
+      "utility": "Southwestern Electric Power Co",
+      "region": "LA_AR_TX",
+      "ratio": {
+          "LA": 0.4206553464,
+          "TX": 0.3465733346793728,
+          "AR": 0.2327713189206272
+      }
+    },
+    {
+      "client_id": "sre_MS_AL",
+      "utility": "Singing River Electric",
+      "region": "MS_AL",
+      "ratio": {
+          "MS": 0.9956599469823069,
+          "AL": 0.0043400530176931
+      }
+    },
+    {
+      "client_id": "sussex_NJ_NY",
+      "utility": "Sussex REC",
+      "region": "NJ_NY",
+      "ratio": {
+          "NJ": 0.984256285736,
+          "NY": 0.0157437142633
+      }
+    },
+    {
+      "client_id": "sve_SD_MN_IA",
+      "utility": "Sioux Valley Energy",
+      "region": "SD_MN_IA",
+      "ratio": {
+          "SD": 0.9529183354062,
+          "MN": 0.047076664593766,
+          "IA": 0.000005
+      }
+    },
+    {
+      "client_id": "tcemc_TN_KY",
+      "utility": "Tri-County EMC",
+      "region": "TN_KY",
+      "ratio": {
+          "TN": 0.52659246876,
+          "KY": 0.473407531233
+      }
+    },
+    {
+      "client_id": "wrecc_KY_TN",
+      "utility": "Warren RECC",
+      "region": "KY_TN",
+      "ratio": {
+          "TN": 0.001910737570523,
+          "KY": 0.99808926242
+      }
+    },
+    {
+      "client_id": "ywelec_CO_NE",
+      "utility": "Y-W Electric Association",
+      "region": "CO_NE",
+      "ratio": {
+          "CO": 0.98733710351,
+          "NE": 0.0126628964838
+      }
+    },
+    {
+      "client_id": "nwe_MT_SD_WY",
+      "utility": "NorthWestern Energy",
+      "region": "MT_SD_WY",
+      "ratio": {
+          "MT": 0.88949283,
+          "SD": 0.1104471650256636,
+          "WY": 0.00006
+      }
+    },
+    {
+      "client_id": "mae_IA_SD_IL",
+      "utility": "MidAmerican Energy Company",
+      "region": "IA_SD_IL",
+      "ratio": {
+          "IA": 0.8905644,
+          "SD": 0.006365,
+          "IL": 0.10307
+      }
+    },
+    {
+      "client_id": "ipc_ID_OR",
+      "utility": "Idaho Power Company",
+      "region": "ID_OR",
+      "ratio": {
+          "ID": 0.972099578,
+          "OR": 0.0279004210361465
+      }
+    },
+    {
+      "client_id": "unitil_NH_MA",
+      "utility": "Unitil",
+      "region": "NH_MA",
+      "ratio": {
+          "NH": 0.7205122908,
+          "MA": 0.2794877091510019
+      }
+    },
+    {
+      "client_id": "cde_TN_KY",
+      "utility": "Clarksville Dept of Electricity",
+      "region": "TN_KY",
+      "ratio": {
+          "TN": 0.929501222,
+          "KY": 0.07049877710
+      }
+    },
+    {
+      "client_id": "tsemc_GA_TN_NC",
+      "utility": "Tri-State EMC",
+      "region": "GA_TN_NC",
+      "ratio": {
+          "TN": 0.7573562,
+          "GA": 0.1597102761430512,
+          "NC": 0.0829335238569488
+      }
+    },
+    {
+      "client_id": "pvec_TN_VA",
+      "utility": "Powell Valley Electric Coop",
+      "region": "TN_VA",
+      "ratio": {
+          "TN": 0.758071446,
+          "VA": 0.2419285538914805
+      }
+    },
+    {
+      "client_id": "cec_AR_MO",
+      "utility": "Carroll Electric Coop",
+      "region": "AR_MO",
+      "ratio": {
+          "AR": 0.89443590580777,
+          "MO": 0.105564094192
+      }
+    },
+    {
+      "client_id": "epb_TN_GA",
+      "utility": "Electric Power Board of Chattanooga",
+      "region": "TN_GA",
+      "ratio": {
+          "TN": 0.9646305555555556,
+          "GA": 0.0353694444
+      }
+    },
+    {
+      "client_id": "mwec_MT_ND",
+      "utility": "Mountrail-Williams Electric Coop",
+      "region": "MT_ND",
+      "ratio": {
+          "MT": 0.3063504649,
+          "ND": 0.69364953506811
+      }
+    }
+
+
+]

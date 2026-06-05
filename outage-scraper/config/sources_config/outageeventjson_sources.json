@@ -1,0 +1,16 @@
+[
+  {
+    "id": "wps_WI",
+    "utility": "Wisconsin Public Service",
+    "region": "WI",
+    "state": "WI",
+    "data_url": "https://www.wisconsinpublicservice.com/outagesummary/view/OutageEventJSON"
+  },
+  {
+    "id": "we_WI",
+    "utility": "Wisconsin Electric Power Company",
+    "region": "WI",
+    "state": "WI",
+    "data_url": "https://www.we-energies.com/outagesummary/view/OutageEventJSON"
+  }
+]

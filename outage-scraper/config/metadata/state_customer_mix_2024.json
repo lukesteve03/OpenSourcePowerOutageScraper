@@ -1,0 +1,517 @@
+{
+  "schema_version": "1.0.0",
+  "service_type_filter": "Bundled",
+  "states": {
+    "AK": {
+      "com": 0.15987,
+      "customers_com": 57009,
+      "customers_ind": 1191,
+      "customers_res": 298397,
+      "customers_total": 356597,
+      "ind": 0.00334,
+      "res": 0.836791,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "AL": {
+      "com": 0.139491,
+      "customers_com": 389925,
+      "customers_ind": 7246,
+      "customers_res": 2398172,
+      "customers_total": 2795343,
+      "ind": 0.002592,
+      "res": 0.857917,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "AR": {
+      "com": 0.120317,
+      "customers_com": 207035,
+      "customers_ind": 36772,
+      "customers_res": 1476944,
+      "customers_total": 1720751,
+      "ind": 0.02137,
+      "res": 0.858314,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "AZ": {
+      "com": 0.099814,
+      "customers_com": 348423,
+      "customers_ind": 7555,
+      "customers_res": 3134733,
+      "customers_total": 3490711,
+      "ind": 0.002164,
+      "res": 0.898021,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "CA": {
+      "com": 0.10767,
+      "customers_com": 1052086,
+      "customers_ind": 124065,
+      "customers_res": 8595225,
+      "customers_total": 9771376,
+      "ind": 0.012697,
+      "res": 0.879633,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "CO": {
+      "com": 0.136222,
+      "customers_com": 405693,
+      "customers_ind": 14750,
+      "customers_res": 2557732,
+      "customers_total": 2978175,
+      "ind": 0.004953,
+      "res": 0.858825,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "CT": {
+      "com": 0.074107,
+      "customers_com": 99917,
+      "customers_ind": 1894,
+      "customers_res": 1246469,
+      "customers_total": 1348280,
+      "ind": 0.001405,
+      "res": 0.924488,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "DC": {
+      "com": 0.060922,
+      "customers_com": 18546,
+      "customers_ind": 0,
+      "customers_res": 285878,
+      "customers_total": 304424,
+      "ind": 0.0,
+      "res": 0.939078,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "DE": {
+      "com": 0.099158,
+      "customers_com": 49277,
+      "customers_ind": 1099,
+      "customers_res": 446576,
+      "customers_total": 496952,
+      "ind": 0.002211,
+      "res": 0.89863,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "FL": {
+      "com": 0.111132,
+      "customers_com": 1309027,
+      "customers_ind": 26610,
+      "customers_res": 10443373,
+      "customers_total": 11779010,
+      "ind": 0.002259,
+      "res": 0.886609,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "GA": {
+      "com": 0.113422,
+      "customers_com": 619171,
+      "customers_ind": 24336,
+      "customers_res": 4815501,
+      "customers_total": 5459008,
+      "ind": 0.004458,
+      "res": 0.88212,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "HI": {
+      "com": 0.117666,
+      "customers_com": 59655,
+      "customers_ind": 821,
+      "customers_res": 446512,
+      "customers_total": 506988,
+      "ind": 0.001619,
+      "res": 0.880715,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "IA": {
+      "com": 0.147201,
+      "customers_com": 251716,
+      "customers_ind": 9477,
+      "customers_res": 1448818,
+      "customers_total": 1710011,
+      "ind": 0.005542,
+      "res": 0.847257,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "ID": {
+      "com": 0.121339,
+      "customers_com": 123982,
+      "customers_ind": 29658,
+      "customers_res": 868141,
+      "customers_total": 1021781,
+      "ind": 0.029026,
+      "res": 0.849635,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "IL": {
+      "com": 0.08501,
+      "customers_com": 376256,
+      "customers_ind": 3131,
+      "customers_res": 4046611,
+      "customers_total": 4425998,
+      "ind": 0.000707,
+      "res": 0.914282,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "IN": {
+      "com": 0.108641,
+      "customers_com": 374858,
+      "customers_ind": 19345,
+      "customers_res": 3056216,
+      "customers_total": 3450419,
+      "ind": 0.005607,
+      "res": 0.885752,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "KS": {
+      "com": 0.154561,
+      "customers_com": 245169,
+      "customers_ind": 23963,
+      "customers_res": 1317095,
+      "customers_total": 1586227,
+      "ind": 0.015107,
+      "res": 0.830332,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "KY": {
+      "com": 0.135898,
+      "customers_com": 327448,
+      "customers_ind": 4846,
+      "customers_res": 2077215,
+      "customers_total": 2409509,
+      "ind": 0.002011,
+      "res": 0.862091,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "LA": {
+      "com": 0.122116,
+      "customers_com": 301288,
+      "customers_ind": 18203,
+      "customers_res": 2147745,
+      "customers_total": 2467236,
+      "ind": 0.007378,
+      "res": 0.870507,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MA": {
+      "com": 0.105266,
+      "customers_com": 152524,
+      "customers_ind": 6143,
+      "customers_res": 1290266,
+      "customers_total": 1448933,
+      "ind": 0.00424,
+      "res": 0.890494,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MD": {
+      "com": 0.073484,
+      "customers_com": 171922,
+      "customers_ind": 5246,
+      "customers_res": 2162409,
+      "customers_total": 2339577,
+      "ind": 0.002242,
+      "res": 0.924273,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "ME": {
+      "com": 0.107345,
+      "customers_com": 81499,
+      "customers_ind": 1109,
+      "customers_res": 676615,
+      "customers_total": 759223,
+      "ind": 0.001461,
+      "res": 0.891194,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MI": {
+      "com": 0.110109,
+      "customers_com": 559500,
+      "customers_ind": 5465,
+      "customers_res": 4516346,
+      "customers_total": 5081311,
+      "ind": 0.001076,
+      "res": 0.888815,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MN": {
+      "com": 0.1064,
+      "customers_com": 308460,
+      "customers_ind": 9410,
+      "customers_res": 2581180,
+      "customers_total": 2899050,
+      "ind": 0.003246,
+      "res": 0.890354,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MO": {
+      "com": 0.120681,
+      "customers_com": 403957,
+      "customers_ind": 9443,
+      "customers_res": 2933914,
+      "customers_total": 3347314,
+      "ind": 0.002821,
+      "res": 0.876498,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MS": {
+      "com": 0.154288,
+      "customers_com": 246813,
+      "customers_ind": 12415,
+      "customers_res": 1340459,
+      "customers_total": 1599687,
+      "ind": 0.007761,
+      "res": 0.837951,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "MT": {
+      "com": 0.177842,
+      "customers_com": 123085,
+      "customers_ind": 11588,
+      "customers_res": 557430,
+      "customers_total": 692103,
+      "ind": 0.016743,
+      "res": 0.805415,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NC": {
+      "com": 0.128872,
+      "customers_com": 751027,
+      "customers_ind": 8930,
+      "customers_res": 5067762,
+      "customers_total": 5827719,
+      "ind": 0.001532,
+      "res": 0.869596,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "ND": {
+      "com": 0.158864,
+      "customers_com": 77191,
+      "customers_ind": 10864,
+      "customers_res": 397839,
+      "customers_total": 485894,
+      "ind": 0.022359,
+      "res": 0.818777,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NE": {
+      "com": 0.142721,
+      "customers_com": 161501,
+      "customers_ind": 64672,
+      "customers_res": 905415,
+      "customers_total": 1131588,
+      "ind": 0.057152,
+      "res": 0.800128,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NH": {
+      "com": 0.121202,
+      "customers_com": 58997,
+      "customers_ind": 1234,
+      "customers_res": 426536,
+      "customers_total": 486767,
+      "ind": 0.002535,
+      "res": 0.876263,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NJ": {
+      "com": 0.108916,
+      "customers_com": 433210,
+      "customers_ind": 8516,
+      "customers_res": 3535752,
+      "customers_total": 3977478,
+      "ind": 0.002141,
+      "res": 0.888943,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NM": {
+      "com": 0.135446,
+      "customers_com": 148104,
+      "customers_ind": 9256,
+      "customers_res": 936098,
+      "customers_total": 1093458,
+      "ind": 0.008465,
+      "res": 0.85609,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NV": {
+      "com": 0.118828,
+      "customers_com": 177538,
+      "customers_ind": 4777,
+      "customers_res": 1311755,
+      "customers_total": 1494070,
+      "ind": 0.003197,
+      "res": 0.877974,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "NY": {
+      "com": 0.118278,
+      "customers_com": 909927,
+      "customers_ind": 10457,
+      "customers_res": 6772753,
+      "customers_total": 7693137,
+      "ind": 0.001359,
+      "res": 0.880363,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "OH": {
+      "com": 0.089938,
+      "customers_com": 213877,
+      "customers_ind": 6668,
+      "customers_res": 2157510,
+      "customers_total": 2378055,
+      "ind": 0.002804,
+      "res": 0.907258,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "OK": {
+      "com": 0.135838,
+      "customers_com": 298476,
+      "customers_ind": 20002,
+      "customers_res": 1878818,
+      "customers_total": 2197296,
+      "ind": 0.009103,
+      "res": 0.855059,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "OR": {
+      "com": 0.115316,
+      "customers_com": 246949,
+      "customers_ind": 26538,
+      "customers_res": 1868012,
+      "customers_total": 2141499,
+      "ind": 0.012392,
+      "res": 0.872292,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "PA": {
+      "com": 0.094592,
+      "customers_com": 444311,
+      "customers_ind": 3175,
+      "customers_res": 4249641,
+      "customers_total": 4697127,
+      "ind": 0.000676,
+      "res": 0.904732,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "RI": {
+      "com": 0.095653,
+      "customers_com": 35912,
+      "customers_ind": 988,
+      "customers_res": 338542,
+      "customers_total": 375442,
+      "ind": 0.002632,
+      "res": 0.901716,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "SC": {
+      "com": 0.137847,
+      "customers_com": 413387,
+      "customers_ind": 3604,
+      "customers_res": 2581882,
+      "customers_total": 2998873,
+      "ind": 0.001202,
+      "res": 0.860951,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "SD": {
+      "com": 0.151681,
+      "customers_com": 78291,
+      "customers_ind": 4317,
+      "customers_res": 433548,
+      "customers_total": 516156,
+      "ind": 0.008364,
+      "res": 0.839955,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "TN": {
+      "com": 0.146349,
+      "customers_com": 542965,
+      "customers_ind": 1006,
+      "customers_res": 3166103,
+      "customers_total": 3710074,
+      "ind": 0.000271,
+      "res": 0.85338,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "TX": {
+      "com": 0.107526,
+      "customers_com": 1557087,
+      "customers_ind": 376098,
+      "customers_res": 12547863,
+      "customers_total": 14481048,
+      "ind": 0.025972,
+      "res": 0.866502,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "UT": {
+      "com": 0.10203,
+      "customers_com": 145854,
+      "customers_ind": 10805,
+      "customers_res": 1272861,
+      "customers_total": 1429520,
+      "ind": 0.007558,
+      "res": 0.890411,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "VA": {
+      "com": 0.108554,
+      "customers_com": 445475,
+      "customers_ind": 3768,
+      "customers_res": 3654481,
+      "customers_total": 4103724,
+      "ind": 0.000918,
+      "res": 0.890528,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "VT": {
+      "com": 0.165524,
+      "customers_com": 64308,
+      "customers_ind": 243,
+      "customers_res": 323960,
+      "customers_total": 388511,
+      "ind": 0.000625,
+      "res": 0.83385,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "WA": {
+      "com": 0.106619,
+      "customers_com": 405211,
+      "customers_ind": 26372,
+      "customers_res": 3368978,
+      "customers_total": 3800561,
+      "ind": 0.006939,
+      "res": 0.886442,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "WI": {
+      "com": 0.114765,
+      "customers_com": 369433,
+      "customers_ind": 5739,
+      "customers_res": 2843874,
+      "customers_total": 3219046,
+      "ind": 0.001783,
+      "res": 0.883452,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "WV": {
+      "com": 0.14766,
+      "customers_com": 152012,
+      "customers_ind": 11005,
+      "customers_res": 866456,
+      "customers_total": 1029473,
+      "ind": 0.01069,
+      "res": 0.84165,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    },
+    "WY": {
+      "com": 0.165009,
+      "customers_com": 58983,
+      "customers_ind": 11995,
+      "customers_res": 286475,
+      "customers_total": 357453,
+      "ind": 0.033557,
+      "res": 0.801434,
+      "source": "EIA861 Sales_Ult_Cust 2024 (Service Type=Bundled)"
+    }
+  },
+  "year": 2024
+}

@@ -1,0 +1,80 @@
+[
+    {
+    "id": "tve_MS",
+    "utility": "Tallahatchie Valley Electric",
+    "region": "MS",
+    "client_name": "TALLAHATCHIE"
+    },    
+    {
+    "id": "svec_VA",
+    "utility": "Shenandoah Valley Electric Coop",
+    "region": "VA",
+    "client_name": "SVEC"
+    },    
+    {
+    "id": "gspc_GA",
+    "utility": "GreyStone Power Corporation",
+    "region": "GA",
+    "client_name": "GREYS"
+    },    
+    {
+    "id": "nemepa_MS",
+    "utility": "North East Mississippi EPA",
+    "region": "MS",
+    "client_name": "NEMEPA"
+    },    
+    {
+    "id": "acepa_MS",
+    "utility": "Alcorn County EPA",
+    "region": "MS",
+    "client_name": "ALCORN_COUNTY"
+    },    
+    {
+    "id": "pec_TN",
+    "utility": "Plateau Electric Coop",
+    "region": "TN",
+    "client_name": "plateau"
+    },    
+    {
+    "id": "wemc_GA",
+    "utility": "Walton EMC",
+    "region": "GA",
+    "client_name": "WALTON"
+    },    
+    {
+    "id": "cfu_IA",
+    "utility": "Cedar Falls Utilities",
+    "region": "IA",
+    "client_name": "cfu"
+    },    
+    {
+    "id": "cde_TN_KY",
+    "utility": "Clarksville Dept of Electricity",
+    "region": "TN_KY",
+    "client_name": "CDE"
+    },    
+    {
+    "id": "tsemc_GA_TN_NC",
+    "utility": "Tri-State EMC",
+    "region": "GA_TN_NC",
+    "client_name": "tsemc"
+    },    
+    {
+    "id": "gwp_CA",
+    "utility": "Glendale Water & Power",
+    "region": "CA",
+    "client_name": "glendale"
+    },    
+    {
+    "id": "svp_CA",
+    "utility": "Silicon Valley Power",
+    "region": "CA",
+    "client_name": "santa_clara"
+    },    
+    {
+    "id": "cec_AR_MO",
+    "utility": "Carroll Electric Coop",
+    "region": "AR_MO",
+    "client_name": "CECAR"
+    }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "rmp_ID",
+    "utility": "Rocky Mountain Power",
+    "region": "ID",
+    "state": "ID",
+    "data_url": "https://www.rockymountainpower.net/etc/pcorp/datafiles/outagemap/listID.json"
+  },
+    {
+    "id": "rmp_UT",
+    "utility": "Rocky Mountain Power",
+    "region": "UT",
+    "state": "UT",
+    "data_url": "https://www.rockymountainpower.net/etc/pcorp/datafiles/outagemap/listUT.json"
+  },
+    {
+    "id": "rmp_WY",
+    "utility": "Rocky Mountain Power",
+    "region": "WY",
+    "state": "WY",
+    "data_url": "https://www.rockymountainpower.net/etc/pcorp/datafiles/outagemap/listWY.json"
+  },
+  {
+    "id": "pp_WA",
+    "utility": "Pacific Power",
+    "region": "WA",
+    "state": "WA",
+    "data_url": "https://www.pacificpower.net/etc/pcorp/datafiles/outagemap/listWA.json"
+  },
+  {
+    "id": "pp_OR",
+    "utility": "Pacific Power",
+    "region": "OR",
+    "state": "OR",
+    "data_url": "https://www.pacificpower.net/etc/pcorp/datafiles/outagemap/listOR.json"
+  },
+  {
+    "id": "pp_CA",
+    "utility": "Pacific Power",
+    "region": "CA",
+    "state": "CA",
+    "data_url": "https://www.pacificpower.net/etc/pcorp/datafiles/outagemap/listCA.json"
+  }
+]

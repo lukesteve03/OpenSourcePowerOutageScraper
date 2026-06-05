@@ -1,0 +1,21 @@
+[
+    {
+    "id": "nwe_MT_SD_WY",
+    "utility": "NorthWestern Energy",
+    "region": "MT_SD_WY",
+    "data_url": "https://www.northwesternenergy.com/get-outage-map-data",
+    "backend": "d_string_events",
+    "state": null,
+    "status_exclude": ["ARCHIVED"],
+    "field_map": {
+        "customers_out": "NUM_CUST",
+        "area_name": "DISPATCHGROUP",
+        "etr": "EST_REP_TIME",
+        "start_time": "OFF_DTS",
+        "event_key": "EVENTID",
+        "lon": "XCOORD",
+        "lat": "YCOORD",
+        "status": "EVENT_STATUS"
+    }
+    }
+]

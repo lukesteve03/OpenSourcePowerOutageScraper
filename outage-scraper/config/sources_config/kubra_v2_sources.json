@@ -1,0 +1,463 @@
+[
+  {
+    "id": "emtc_ME",
+    "utility": "Eastern Maine Power Coop",
+    "region": "ME",
+    "outagesSummary_json": "https://outages.emec.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.emec.com/data/outages.json?v=2",
+    "boundaries_json": "https://outages.emec.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "pec_AL",
+    "utility": "Pioneer Electric Coop",
+    "region": "AL",
+    "outagesSummary_json": "https://maps.pioneerelectric.com/data/outageSummary.json?v=2",
+    "outages_json": "https://maps.pioneerelectric.com/data/outages.json?v=2",
+    "boundaries_json": "https://maps.pioneerelectric.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "clark_KY",
+    "utility": "Clark Energy Coop",
+    "region": "KY",
+    "outagesSummary_json": "https://outage.clarkenergy.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.clarkenergy.com/data/outages.json?v=2",
+    "boundaries_json": "https://outage.clarkenergy.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "cec_OK",
+    "utility": "Central Electric Coop",
+    "region": "OK",
+    "outagesSummary_json": "https://outagemap.cec.coop:7576/data/outageSummary.json?v=2",
+    "outages_json": "https://outagemap.cec.coop:7576/data/outages.json?v=2",
+    "boundaries_json": "https://outagemap.cec.coop:7576/data/boundaries.json?v=2"
+  },
+
+  {
+    "id": "nli_WA_ID_MT",
+    "utility": "Northern Lights Inc",
+    "region": "WA_ID_MT",
+    "outagesSummary_json": "https://publicweb.nli.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://publicweb.nli.coop/data/outages.json?v=2",
+    "boundaries_json": "https://publicweb.nli.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "fhec_MT",
+    "utility": "Flathead Electric Coop",
+    "region": "MT",
+    "outagesSummary_json": "https://outage.flathead.coop:8181/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.flathead.coop:8181/data/outages.json?v=2",
+    "boundaries_json": "https://outage.flathead.coop:8181/data/boundaries.json?v=2"
+  },
+  {
+    "id": "sussex_NJ_NY",
+    "utility": "Sussex REC",
+    "region": "NJ_NY",
+    "outagesSummary_json": "https://outages.sussexrec.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.sussexrec.com/data/outages.json?v=2",
+    "boundaries_json": "https://outages.sussexrec.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "alap_IN",
+    "utility": "Anderson Light and Power",
+    "region": "IN",
+    "outagesSummary_json": "https://wov.cityofanderson.com/data/outageSummary.json?v=2",
+    "outages_json": "https://wov.cityofanderson.com/data/outages.json?v=2",
+    "boundaries_json": "https://wov.cityofanderson.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "ywelec_CO_NE",
+    "utility": "Y-W Electric Association",
+    "region": "CO_NE",
+    "outagesSummary_json": "https://outage.ywelectric.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.ywelectric.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outage.ywelectric.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "mid_CA",
+    "utility": "Modesto Irrigation District",
+    "region": "CA",
+    "outagesSummary_json": "https://outage.mid.org/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.mid.org/data/outages.json?v=2",
+    "boundaries_json": "https://outage.mid.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "mdkec_AL",
+    "utility": "Marshall-DeKalb Electric Coop",
+    "region": "AL",
+    "outagesSummary_json": "https://outage.mdec.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.mdec.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outage.mdec.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "detec_TX",
+    "utility": "Deep East Texas Electric Coop",
+    "region": "TX",
+    "outagesSummary_json": "http://135.84.115.162:8082/data/outageSummary.json?v=2",
+    "outages_json": "http://135.84.115.162:8082/data/outages.json?v=2",
+    "boundaries_json": "http://135.84.115.162:8082/data/boundaries.json?v=2"
+  },
+  {
+    "id": "4count_MS",
+    "utility": "4-County EPA",
+    "region": "MS",
+    "outagesSummary_json": "https://outages.4county.org:8181/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.4county.org:8181/data/outages.json?v=2",
+    "boundaries_json": "https://outages.4county.org:8181/data/boundaries.json?v=2"
+  },
+  {
+    "id": "bsrecc_KY",
+    "utility": "Big Sandy RECC",
+    "region": "KY",
+    "outagesSummary_json": "https://outagemap.bigsandyrecc.com/data/outageSummary.json",
+    "outages_json": "https://outagemap.bigsandyrecc.com/data/outages.json",
+    "boundaries_json": "https://outagemap.bigsandyrecc.com/data/boundaries.json"
+  },
+  {
+    "id": "tcepa_MS",
+    "utility": "Tishomingo County EPA",
+    "region": "MS",
+    "outagesSummary_json": "https://outages.tcepa.com:7576/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.tcepa.com:7576/data/outages.json?v=2",
+    "boundaries_json": "https://outages.tcepa.com:7576/data/boundaries.json?v=2"
+  },
+  {
+    "id": "tcemc_TN_KY",
+    "utility": "Tri-County EMC",
+    "region": "TN_KY",
+    "outagesSummary_json": "https://outages.tcemc.org/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.tcemc.org/data/outages.json?v=2",
+    "boundaries_json": "https://outages.tcemc.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "des_TN",
+    "utility": "Dickson Electric System",
+    "region": "TN",
+    "outagesSummary_json": "https://outage.dicksonelectric.com/data/outageSummary.json",
+    "outages_json": "https://outage.dicksonelectric.com/data/outages.json",
+    "boundaries_json": "https://outage.dicksonelectric.com/data/boundaries.json"
+  },
+  {
+    "id": "brec_SC",
+    "utility": "Blue Ridge Electric Coop",
+    "region": "SC",
+    "outagesSummary_json": "https://www.brecoutagemap.com:7575/data/outageSummary.json?v=2",
+    "outages_json": "https://www.brecoutagemap.com:7575/data/outages.json?v=2",
+    "boundaries_json": "https://www.brecoutagemap.com:7575/data/boundaries.json?v=2"
+  },
+  {
+    "id": "bbec_TX",
+    "utility": "Bluebonnet Electric Coop",
+    "region": "TX",
+    "outagesSummary_json": "https://outage.bluebonnetelectric.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.bluebonnetelectric.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outage.bluebonnetelectric.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "bgenergy_KY",
+    "utility": "Blue Grass Energy Coop",
+    "region": "KY",
+    "outagesSummary_json": "https://outage.bgenergy.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.bgenergy.com/data/outages.json?v=2",
+    "boundaries_json": "https://outage.bgenergy.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "otp_ND_SD_MN",
+    "utility": "Otter Tail Power Company",
+    "region": "ND_SD_MN",
+    "outagesSummary_json": "https://outages.otpco.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.otpco.com/data/outages.json?v=2",
+    "boundaries_json": "https://outages.otpco.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "scp_OH",
+    "utility": "South Central Power",
+    "region": "OH",
+    "outagesSummary_json": "https://outage.southcentralpower.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.southcentralpower.com/data/outages.json?v=2",
+    "boundaries_json": "https://outage.southcentralpower.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "brmemc_GA_NC",
+    "utility": "Blue Ridge Mountain EMC",
+    "region": "GA_NC",
+    "outagesSummary_json": "http://outage.brmemc.com:8008/data/outageSummary.json?v=2",
+    "outages_json": "http://outage.brmemc.com:8008/data/outages.json?v=2",
+    "boundaries_json": "http://outage.brmemc.com:8008/data/boundaries.json?v=2"
+  },
+  {
+    "id": "dixie_LA",
+    "utility": "Dixie EMC",
+    "region": "LA",
+    "outagesSummary_json": "https://outagemap.dixie.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outagemap.dixie.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outagemap.dixie.coop/data/boundaries.json?v=2",
+    "verify_ssl": true
+  },
+  {
+    "id": "ucs_TX",
+    "utility": "United Coop Services",
+    "region": "TX",
+    "outagesSummary_json": "https://outage.united-cs.com:7577/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.united-cs.com:7577/data/outages.json?v=2",
+    "boundaries_json": "https://outage.united-cs.com:7577/data/boundaries.json?v=2"
+  },
+  {
+    "id": "ngemc_GA",
+    "utility": "North Georgia EMC",
+    "region": "GA",
+    "outagesSummary_json": "https://www2.ngemc.com/data/outageSummary.json?v=2",
+    "outages_json": "https://www2.ngemc.com/data/outages.json?v=2",
+    "boundaries_json": "https://www2.ngemc.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "gvec_TX",
+    "utility": "Guadalupe Valley Electric Coop",
+    "region": "TX",
+    "outagesSummary_json": "https://outages.gvec.org/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.gvec.org/data/outages.json?v=2",
+    "boundaries_json": "https://outages.gvec.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "fec_AR",
+    "utility": "First Electric Coop",
+    "region": "AR",
+    "outagesSummary_json": "https://outage.fecc.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.fecc.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outage.fecc.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "hec_SC",
+    "utility": "Horry Electric Coop",
+    "region": "SC",
+    "outagesSummary_json": "https://outages.horryelectric.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.horryelectric.com/data/outages.json?v=2",
+    "boundaries_json": "https://outages.horryelectric.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "flint_GA",
+    "utility": "Flint Energies",
+    "region": "GA",
+    "outagesSummary_json": "http://outage.flintemc.com:8283/data/outageSummary.json?v=2",
+    "outages_json": "http://outage.flintemc.com:8283/data/outages.json?v=2",
+    "boundaries_json": "http://outage.flintemc.com:8283/data/boundaries.json?v=2"
+  },
+  {
+    "id": "fec_TX",
+    "utility": "Farmers Electric Coop",
+    "region": "TX",
+    "outagesSummary_json": "https://outageviewer.fecelectric.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outageviewer.fecelectric.com/data/outages.json?v=2",
+    "boundaries_json": "https://outageviewer.fecelectric.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "bemcc_AL",
+    "utility": "Baldwin EMC Coop",
+    "region": "AL",
+    "outagesSummary_json": "https://oms.baldwinemc.com:82/data/outageSummary.json?v=2",
+    "outages_json": "https://oms.baldwinemc.com:82/data/outages.json?v=2",
+    "boundaries_json": "https://oms.baldwinemc.com:82/data/boundaries.json?v=2",
+    "verify_ssl": false
+  },
+  {
+    "id": "tvec_TX",
+    "utility": "Trinity Valley Electric Coop",
+    "region": "TX",
+    "outagesSummary_json": "https://outages.tvec.net/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.tvec.net/data/outages.json?v=2",
+    "boundaries_json": "https://outages.tvec.net/data/boundaries.json?v=2"
+  },
+  {
+    "id": "upc_NC",
+    "utility": "Union Power Coop",
+    "region": "NC",
+    "outagesSummary_json": "https://outage.union-power.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.union-power.com/data/outages.json?v=2",
+    "boundaries_json": "https://outage.union-power.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "dremc_TN",
+    "utility": "Duck River EMC",
+    "region": "TN",
+    "outagesSummary_json": "https://outagemap.dremc.com:8182/data/outageSummary.json?v=2",
+    "outages_json": "https://outagemap.dremc.com:8182/data/outages.json?v=2",
+    "boundaries_json": "https://outagemap.dremc.com:8182/data/boundaries.json?v=2"
+  },
+  {
+    "id": "pec_SC",
+    "utility": "Palmetto Electric Coop",
+    "region": "SC",
+    "outagesSummary_json": "http://66.180.237.180:83/data/outageSummary.json?v=2",
+    "outages_json": "http://66.180.237.180:83/data/outages.json?v=2",
+    "boundaries_json": "http://66.180.237.180:83/data/boundaries.json?v=2"
+  },
+  {
+    "id": "sre_MS_AL",
+    "utility": "Singing River Electric",
+    "region": "MS_AL",
+    "outagesSummary_json": "https://outageviewer.singingriver.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outageviewer.singingriver.com/data/outages.json?v=2",
+    "boundaries_json": "https://outageviewer.singingriver.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "wrecc_KY_TN",
+    "utility": "Warren RECC",
+    "region": "KY_TN",
+    "outagesSummary_json": "http://12.153.21.72:82/data/outageSummary.json?v=2",
+    "outages_json": "http://12.153.21.72:82/data/outages.json?v=2",
+    "boundaries_json": "http://12.153.21.72:82/data/boundaries.json?v=2"
+  },
+  {
+    "id": "spec_TX",
+    "utility": "South Plains Electric Coop",
+    "region": "TX",
+    "outagesSummary_json": "https://outage.spec.coop/data/outageSummary.json",
+    "outages_json": "https://outage.spec.coop/data/outages.json",
+    "boundaries_json": "https://outage.spec.coop/data/boundaries.json"
+  },
+  {
+    "id": "remc_NC",
+    "utility": "Rutherford EMC",
+    "region": "NC",
+    "outagesSummary_json": "http://cvoutage.remc.com:8083/data/outageSummary.json",
+    "outages_json": "http://cvoutage.remc.com:8083/data/outages.json",
+    "boundaries_json": "http://cvoutage.remc.com:8083/data/boundaries.json"
+  },
+  {
+    "id": "cwec_FL",
+    "utility": "Choctawhatchee Electric Coop",
+    "region": "FL",
+    "outagesSummary_json": "https://outageview.chelco.com:8080/data/outageSummary.json?v=2",
+    "outages_json": "https://outageview.chelco.com:8080/data/outages.json?v=2",
+    "boundaries_json": "https://outageview.chelco.com:8080/data/boundaries.json?v=2"
+  },
+  {
+    "id": "crec_MO",
+    "utility": "Cuivre River Electric Coop",
+    "region": "MO",
+    "outagesSummary_json": "https://outage.cuivre.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.cuivre.com/data/outages.json?v=2",
+    "boundaries_json": "https://outage.cuivre.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "spe_MS",
+    "utility": "Southern Pine Electric",
+    "region": "MS",
+    "outagesSummary_json": "https://outages.southernpine.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.southernpine.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outages.southernpine.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "vea_NV",
+    "utility": "Valley Electric Association",
+    "region": "NV",
+    "outagesSummary_json": "https://outages.vea.coop/data/outageSummary.json?v=2",
+    "outages_json": "https://outages.vea.coop/data/outages.json?v=2",
+    "boundaries_json": "https://outages.vea.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "ccec_ND",
+    "utility": "Cass County Electric Coop",
+    "region": "ND",
+    "outagesSummary_json": "https://outage.kwh.com/data/outageSummary.json",
+    "outages_json": "https://outage.kwh.com/data/outages.json",
+    "boundaries_json": "https://outage.kwh.com/data/boundaries.json"
+  },
+  {
+    "id": "bec_LA",
+    "utility": "Beauregard Electric Coop",
+    "region": "LA",
+    "outagesSummary_json": "http://www.becioutage.org/data/outageSummary.json?v=2",
+    "outages_json": "http://www.becioutage.org/data/outages.json?v=2",
+    "boundaries_json": "http://www.becioutage.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "gvea_AK",
+    "utility": "Golden Valley Electric Association",
+    "region": "AK",
+    "outagesSummary_json": "https://outage.gvea.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outage.gvea.com/data/outages.json?v=2",
+    "boundaries_json": "https://outage.gvea.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "ame_IA",
+    "utility": "Ames Municipal Electric",
+    "region": "IA",
+    "outagesSummary_json": "http://electric.cityofames.org/data/outageSummary.json?v=2",
+    "outages_json": "http://electric.cityofames.org/data/outages.json?v=2",
+    "boundaries_json": "http://electric.cityofames.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "hwe_OH",
+    "utility": "Hancock-Wood Electric",
+    "region": "OH",
+    "outagesSummary_json": "https://oms.hwe.coop/data/outageSummary.json",
+    "outages_json": "https://oms.hwe.coop/data/outages.json",
+    "boundaries_json": "https://oms.hwe.coop/data/boundaries.json"
+  },
+  {
+    "id": "ce_OH",
+    "utility": "Consolidated Electric",
+    "region": "OH",
+    "outagesSummary_json": "http://outagewatch.consolidatedelectric.coop/data/outageSummary.json?v=2",
+    "outages_json": "http://outagewatch.consolidatedelectric.coop/data/outages.json?v=2",
+    "boundaries_json": "http://outagewatch.consolidatedelectric.coop/data/boundaries.json?v=2"
+  },
+  {
+    "id": "flec_TN",
+    "utility": "Fort Loudoun Electric Coop",
+    "region": "TN",
+    "outagesSummary_json": "http://outage.flec.org/data/outageSummary.json?v=2",
+    "outages_json": "http://outage.flec.org/data/outages.json?v=2",
+    "boundaries_json": "http://outage.flec.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "swtemc_TN",
+    "utility": "Southwest Tennessee Electric Membership Corp",
+    "region": "TN",
+    "outagesSummary_json": "https://map.stemc.com/data/outageSummary.json?v=2",
+    "outages_json": "https://map.stemc.com/data/outages.json?v=2",
+    "boundaries_json": "https://map.stemc.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "eed_TN",
+    "utility": "Elizabethton Electric Dept",
+    "region": "TN",
+    "outagesSummary_json": "https://oms.eesonline.org/data/outageSummary.json?v=2",
+    "outages_json": "https://oms.eesonline.org/data/outages.json?v=2",
+    "boundaries_json": "https://oms.eesonline.org/data/boundaries.json?v=2"
+  },
+  {
+    "id": "ucemc_TN",
+    "utility": "Upper Cumberland EMC",
+    "region": "TN",
+    "outagesSummary_json": "https://outagemap.ucemc.com/data/outageSummary.json?v=2",
+    "outages_json": "https://outagemap.ucemc.com/data/outages.json?v=2",
+    "boundaries_json": "https://outagemap.ucemc.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "pvec_TN_VA",
+    "utility": "Powell Valley Electric Coop",
+    "region": "TN_VA",
+    "outagesSummary_json": "https://outages.pve.coop/data/outageSummary.json",
+    "outages_json": "https://outages.pve.coop/data/outages.json",
+    "boundaries_json": "https://outages.pve.coop/data/boundaries.json",
+    "verify_ssl": false
+  },
+  {
+    "id": "cpws_TN",
+    "utility": "Columbia Power & Water Systems",
+    "region": "TN",
+    "outagesSummary_json": "https://oms.cpws.com/data/outageSummary.json?v=2",
+    "outages_json": "https://oms.cpws.com/data/outages.json?v=2",
+    "boundaries_json": "https://oms.cpws.com/data/boundaries.json?v=2"
+  },
+  {
+    "id": "viwpa_VI",
+    "utility": "Virgin Islands Water & Power Authority",
+    "region": "VI",
+    "outagesSummary_json": "http://outageviewer.viwapa.vi:7575/data/outageSummary.json",
+    "outages_json": "http://outageviewer.viwapa.vi:7575/data/outages.json",
+    "boundaries_json": "http://outageviewer.viwapa.vi:7575/data/boundaries.json",
+    "verify_ssl": false
+  }
+]

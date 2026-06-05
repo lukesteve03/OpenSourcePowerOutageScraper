@@ -1,0 +1,45 @@
+[
+  {
+    "id": "dlc_PA",
+    "utility": "Duquesne Light Company",
+    "region": "PA",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/dlc/map/events/"
+  },
+  {
+    "id": "nes_TN",
+    "utility": "Nashville Electric Service",
+    "region": "TN",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/NES/map/events/"
+  },
+  {
+    "id": "gre_FL",
+    "utility": "Gainesville Regional Utilities",
+    "region": "FL",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/gru/map/events/"
+  },
+  {
+    "id": "kua_FL",
+    "utility": "Kissimmee Utility Authority",
+    "region": "FL",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/kissimmee/map/events"
+  },
+  {
+    "id": "colquitt_GA",
+    "utility": "Colquitt EMC",
+    "region": "GA",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/colquitt/map/events"
+  },
+  {
+    "id": "lus_LA",
+    "utility": "Lafayette Utilities System",
+    "region": "LA",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/lus/map/events"
+  },
+  {
+    "id": "scl_WA",
+    "utility": "Seattle City Light",
+    "region": "WA",
+    "service_url": "https://utilisocial.io/datacapable/v2/p/scl/map/events"
+  }
+]
+
